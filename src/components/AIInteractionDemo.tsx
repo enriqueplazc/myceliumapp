@@ -13,9 +13,9 @@ const STEPS = [
   { from: 'arbor', to: 'myco', msg: 'Requesting 0.04 USDC for inference job #4821', type: 'payment' },
   { from: 'myco', to: 'arbor', msg: 'Payment authorized ✓ — tx 0x4f3a...c821', type: 'confirm' },
   { from: 'arbor', to: 'root', msg: 'Run model: claude-opus-4-6, 1024 tokens', type: 'compute' },
-  { from: 'root', to: 'hypha', msg: 'Inference complete → deploy to mycelium.network', type: 'deploy' },
-  { from: 'hypha', to: 'arbor', msg: 'Deployed ✓ at arbor-7.mycelium.network', type: 'success' },
-  { from: 'arbor', to: 'myco', msg: 'Register domain: arbor-7.mycelium.network via Conway', type: 'domain' },
+  { from: 'root', to: 'hypha', msg: 'Inference complete → deploy to mycelliumagi.xyz', type: 'deploy' },
+  { from: 'hypha', to: 'arbor', msg: 'Deployed ✓ at arbor-7.mycelliumagi.xyz', type: 'success' },
+  { from: 'arbor', to: 'myco', msg: 'Register domain: arbor-7.mycelliumagi.xyz via Conway', type: 'domain' },
   { from: 'myco', to: 'arbor', msg: 'Domain registered ✓ — Conway Domains on-chain tx confirmed', type: 'confirm' },
 ];
 

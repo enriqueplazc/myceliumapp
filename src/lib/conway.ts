@@ -120,7 +120,7 @@ async function signX402Payment(paymentReq: {
  * Check if a domain name is available.
  */
 export async function checkDomainAvailability(name: string): Promise<boolean> {
-  const domain = `${slugify(name)}.mycelium.network`;
+  const domain = `${slugify(name)}.mycelliumagi.xyz`;
   try {
     const res = await fetch(
       `${CONWAY_BASE}/domains/check?domains=${encodeURIComponent(domain)}`,
@@ -144,7 +144,7 @@ export async function checkDomainAvailability(name: string): Promise<boolean> {
  * The node is always created in Supabase even if domain registration fails.
  */
 export async function registerDomain(name: string): Promise<DomainRegistration> {
-  const domain = `${slugify(name)}.mycelium.network`;
+  const domain = `${slugify(name)}.mycelliumagi.xyz`;
 
   // Dev mode mock — only if no real private key
   if (!process.env.CONWAY_WALLET_PRIVATE_KEY && process.env.NODE_ENV === 'development') {

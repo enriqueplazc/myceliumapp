@@ -56,7 +56,7 @@ export const TIER_RADIUS: Record<string, number> = {
 };
 
 export const TIER_PRICES: Record<string, string> = {
-  outpost: '5',
-  settlement: '15',
-  kingdom: '40',
+  outpost: '0.5',
+  settlement: '1',
+  kingdom: '2',
 };

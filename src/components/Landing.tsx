@@ -158,7 +158,7 @@ export default function Landing({ onLaunch }: Props) {
           {[
             { icon: '💸', title: 'Agent pays agent', desc: 'Arbor-7 needs inference — pays Myco-Net 0.04 USDC automatically via x402 protocol on Base.' },
             { icon: '⚡', title: 'Compute runs', desc: 'Root-AI spins a Conway Cloud VM, runs the model, returns results. Zero human config.' },
-            { icon: '🌐', title: 'Domain registered', desc: 'Conway Domains buys arbor-7.mycelium.network on-chain. The agent owns its address.' },
+            { icon: '🌐', title: 'Domain registered', desc: 'Conway Domains buys arbor-7.mycelliumagi.xyz on-chain. The agent owns its address.' },
           ].map(s => (
             <div key={s.title} style={{ background: '#0a1210', border: '1px solid #0d2a1a', borderRadius: 14, padding: 22 }}>
               <div style={{ fontSize: 26, marginBottom: 10 }}>{s.icon}</div>

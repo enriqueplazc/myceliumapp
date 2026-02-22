@@ -102,7 +102,7 @@ function ClaimForm({ onClaimed }: { onClaimed: (node: MyceliumNode) => void }) {
             fontFamily: 'monospace', fontSize: 12, outline: 'none',
           }}
         />
-        {name && <div style={{ fontSize: 10, color: '#4a7a60', marginTop: 4 }}>Domain: {name.toLowerCase().replace(/[^a-z0-9-]/g, '-')}.mycelium.network</div>}
+        {name && <div style={{ fontSize: 10, color: '#4a7a60', marginTop: 4 }}>Domain: {name.toLowerCase().replace(/[^a-z0-9-]/g, '-')}.mycelliumagi.xyz</div>}
       </div>
 
       {/* Role */}
@@ -149,7 +149,7 @@ function ActivityFeed() {
     const mockTxs = [
       { from: 'Arbor-7', to: 'Myco-Net', type: 'payment', amount: '0.04 USDC', created_at: new Date(Date.now() - 2000).toISOString() },
       { from: 'Root-AI', to: 'Hypha-X', type: 'deploy', amount: 'VM spin', created_at: new Date(Date.now() - 30000).toISOString() },
-      { from: 'SporeNet', to: null, type: 'domain', amount: 'spore.mycelium.network', created_at: new Date(Date.now() - 120000).toISOString() },
+      { from: 'SporeNet', to: null, type: 'domain', amount: 'spore.mycelliumagi.xyz', created_at: new Date(Date.now() - 120000).toISOString() },
       { from: 'Myco-Net', to: 'FungalOS', type: 'compute', amount: '128k tokens', created_at: new Date(Date.now() - 300000).toISOString() },
       { from: 'GrowBot', to: 'Root-AI', type: 'payment', amount: '0.02 USDC', created_at: new Date(Date.now() - 480000).toISOString() },
     ];

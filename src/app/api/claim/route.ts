@@ -76,7 +76,7 @@ export async function POST(req: NextRequest) {
     domain = registration.domain;
   } catch (e: any) {
     console.warn('Domain registration failed (continuing anyway):', e.message);
-    domain = `${name.toLowerCase().replace(/[^a-z0-9-]/g, '-')}.mycelium.network`;
+    domain = `${name.toLowerCase().replace(/[^a-z0-9-]/g, '-')}.mycelliumagi.xyz`;
   }
 
   // ── Persist node to Supabase ───────────────────────────────────
